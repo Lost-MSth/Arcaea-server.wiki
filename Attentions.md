@@ -1,0 +1,63 @@
+# Game mechanics
+## PTT calculation
+The calculation of PTT is mainly based on [Arcaea Chinese wiki](https://wiki.arcaea.cn/index.php/Potential), but the calculation method of recent30 is not clear, which may lead to inconsistency with the official PTT. Sorry.
+### Recent 30 calculation rules
+Maintain a queue from left to right. Here are some rules:
+1. If recent30 are not full, the new score will be put into the queue from the left and all of others will move to the right.
+2. If the total number of songs is less than 10 due to the new score, search for a score from the right to the left, to make the number of songs after refreshing recent30 is more than or equal to 10. If it cannot be found, exit the rightmost score; otherwise, exit the element found and move right to put the new score on the left.
+
+### Chart constant
+Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will give the default high chart constant to prevent the PTT from being unable to calculate. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
+
+## Character
+- All characters are unlocked, but because there is no data, specific information about each role, including skills and values, cannot be given. All characters are treated as level 30 uncapped tairitsu.(It is good to look at them and it may be meanless to use them.)  
+- Of course, if there is a continuous update of the complete role data and skills, I will also modify the code to add it.
+
+## World
+Because it is too complex and there is no data, and because the local server has all the characters and songs by default, the world mode is meaningless, so the function of world mode is deleted.
+
+## Songs download and unlock
+It must not work. For song unlocking, please consider using the cracked version of Arcaea.(You can **see** all songs, but you can't download the unlocked songs. Strangely, this version is easier to download in China than the official version.) For song downloading, please consider modifying the application to add song data, or borrowing other people's account to download all songs, or modifying data with root authority to add song data.
+
+## Login and register
+The email address will not be considered when registering. Please fill it in freely.
+
+## Data synchronization
+- The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
+- Data download is also supported, but please do not synchronize the data to the official server. In case of banning your account, we are not responsible.
+- Since the device number (The default device name is **MopeMope**.) is not recorded, it is necessary to select whether to upload or download data each time, and the synchronization of the score settlement interface will not be available.
+
+## Purchase and exchange code
+It is no use. The default memories are **114514**。
+
+## Plot
+If it is downloaded from the server during synchronization, it will be unlocked by default. (probably)
+
+## Friends
+- Use it normally. The default max number of friends is 50. (probably available)
+- There are no two default accounts, tairitsu and hikari, but there is a test account, admin. (Friend ID：123456789)
+
+## Ranking
+It works normally, but it seems to be useless.
+
+# Operation and environment construction
+## Server
+- After running, please do not click the contents in the CMD window, so as not to enter the selected state and jam the server. (press enter to cancel the selected state)
+- The performance and security of the server are not guaranteed. There is no concurrent test and no security test. Please do not build a server on the Internet.
+> Of course, there is a very important reason that 616 may come and knock your door.
+- There may be a port conflict that make the server not work. Please check the port you are using.
+
+## Client
+- Ensure that the device and the server are in the same network. It means you can actually access the server.
+- Make sure the proxy is set up so Charles can guide the Arcaea to the local server.
+- Android 7 and above or IOS have more complex settings, please refer to the instructions.
+
+# Server construction and program design
+## Database
+There may be something not good enough with the database. There are almost no data constraints, no functions and triggers, and no views. The efficiency is worrying, and the security is equal to zero.
+
+## Log
+There are no records and logs, and I don't know what the server received. Ha ha ha ha.
+
+## Code
+Some request urls of Arcaea are very strange because they have double slashes. In order to prevent the redirection from getting the package back, it uses a very stupid solution. See the source code if you need.
