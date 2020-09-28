@@ -9,6 +9,33 @@ It is no need to care about other information in the CMD window. If there is **R
 ## Initialize database
 In the **database** folder, you can find a py file, which is the database initialization program. If you need to delete all user data, you can delete **arcaea_database.db** and then run **database_initialize.py**.
 
+## About song database
+The **arcsong.db** in **database** folder is the song database, and you can change it via a sqlite operating software like **sqlite3**. You also can use other softwares which have GUI.  
+The **sqlite3.exe** is in the **tools** folder.
+
+### How to do it via sqlite3
+1. Make the exe file in the **database** folder, and run it.  
+2. Use `.open arcsong.db` to open the database at first.
+3. Use `insert into songs(sid,name_en,rating_pst,rating_prs,rating_ftr,rating_byn) values('goodtek','GOODTEK (Arcaea Edit)',40,65,93,98);` to add the song which is not in the database. (GOODTEK is already in the database, you know.)
+
+> **sid** means the unique name to show what the song is. (Use '' or "" to show it is a text value.)  
+>  
+> **rating_(pst/prs/ftr/byn)** means the define number(chart const) of the song. (pst=past prs=present ftr=future byn=beyond)  
+> The value is ten times of the chart const. (For example, 98 means it is 9.8 and if the song doesn't have a beyond chart, the value should be -1.)
+>  
+> **name_en** is not important and you can fill it at random, but you must fill it or there will be an error. (Use '' or "" to show it is a text value.)
+> 
+> Only the define number(chart const) and sid of the song is neccessary. You don't need to add other information. (The song database is from another github repository, so it has many things the server doesn't care.)
+
+4. If you want to do other things with the datebase, you can refer to any websites or books which teach you sql language.  
+Here is some useful command.  
+Delete one: `delete from songs where sid='goodtek';`  
+Change one: `update songs set rating_byn=100 where sid='goodtek';`  
+Find one: `select * from songs where sid='goodtek';`  
+Find all (It's better not to use it.): `select * from songs;`  
+
+> You may need to remember what you add to the database, because if there is an update of the song database, you need to add it again.
+
 # Cilent
 ## Run
 1. Make sure that the server starts first and that all configurations are correct. It may be due to the program design of the Arcaea. If the connection is not correct, the Arcaea will automatically switch the connection mode, ignoring the proxy and connect to the official API. (Restart Arcaea to solve it)
