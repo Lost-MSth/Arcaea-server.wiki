@@ -35,6 +35,7 @@ Find one: `select * from songs where sid='goodtek';`
 Find all (It's better not to use it.): `select * from songs;`  
 
 > You may need to remember what you add to the database, because if there is an update of the song database, you need to add it again.
+> In v1.2 and later version, you can use the administration webpage to update and change it.
 
 # Cilent
 ## Run
@@ -47,3 +48,35 @@ If the connection is successful, some information should appear in the CMD windo
 - The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
 - Data download is also supported, but please do not synchronize the data to the official server. In case of banning your account, we are not responsible.
 - Since the device number (**MopeMope**) is not recorded, it is necessary to select whether to upload or download data each time, and the synchronization of the score settlement interface will not be available.
+
+# Webpage
+V1.2 version adds a management web page, you can carry out some auxiliary operations. The web address is http:// IP : PORT /web (For example, the server port is 80 and the IP address is 192.168.1.2, so the webpage is http://192.168.1.2:80/web.）
+## Login
+The default account is admin and the password is admin. Modification is not supported for the time being.
+
+## Abort game part
+### Single player score
+Enter Username or Usercode to find all the best scores of the player.
+
+### Single player ptt
+Enter Username or Usercode to find the player information, including best30 and recent30 data.
+
+### All players
+Here you can directly see the basic information of all players.
+
+### All songs
+Here you can directly see the SIDs and English names of all songs, as well as the chart const for each difficulty.
+
+### Single song chart tops
+After entering the partial SID of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the SID of BADTEK is badtek, and if you enter bad, you can find it.)
+
+## Abort system part
+### Update databases
+Here you can synchronize the old version of the database to the new version of the database and refresh the list of characters owned by players.  
+Uploadable files: arcaea_database.db & arcsong.db  
+Data that does not exist in the new database will be added and the existing data will not be changed.  
+Updated tables include best_score, friend, recent30, user.
+> If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
+
+### Change the songs
+Here you can add or delete the song which you give a specified SID to the database. The chart const is a floating point number, such as 9.8. If there is no certain chart of some difficulty, please fill in -1 instead.
