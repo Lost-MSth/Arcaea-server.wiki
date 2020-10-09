@@ -14,7 +14,13 @@ Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/Bo
 - Of course, if there is a continuous update of the complete role data and skills, I will also modify the code to add it.
 
 ## World
-Because it is too complex and there is no data, and because the local server has all the characters and songs by default, the world mode is meaningless, so the function of world mode is deleted.
+Since v1.3, world mode is available and allowed to custom maps.  
+Due to the lack of data, there are not many maps given, so you can capture the packages and add them by yourself. In the event chapter, two self-made circular maps are given. One can enjoy the pleasure of getting the fragments, and the other is happy to some other extent. (lol)
+
+### Tips
+- Map configuration must be correct. You can refer to the official maps to make your self maps.
+- There must be rewards at the last step of the map, otherwise it may lead to the collapse of Arcaea.
+- Beyond map is different from other maps. Please refer to the official beyond maps and be more careful.
 
 ## Songs download and unlock
 It must not work. For song unlocking, please consider using the cracked version of Arcaea.(You can **see** all songs, but you can't download the unlocked songs. Strangely, this version is easier to download in China than the official version.) For song downloading, please consider modifying the application to add song data, or borrowing other people's account to download all songs, or modifying data with root authority to add song data.
