@@ -37,6 +37,104 @@ Find all (It's better not to use it.): `select * from songs;`
 > You may need to remember what you add to the database, because if there is an update of the song database, you need to add it again.
 > In v1.2 and later version, you can use the administration webpage to update and change it.
 
+
+## About world mode
+Since v1.3, world mode will be available. Here is the way to customize maps.  
+The map data is in **database/map**, saving in **json** format. You can modify them with a text editor, but pay attention to the format.
+### Map parameters
+Here we introduce the function of each parameter in the JSON file.
+#### map_id
+Map name, should be unique, and it is recommended to use a combination of lowercase letters and underscores.
+
+#### is_beyond
+Is it a beyond map?
+
+#### beyond_health
+The total percentage of a beyond map
+
+#### character_affinity
+Only for the beyond map, it means character fit with affinity_multiplier. Here should be the list of character IDs.
+
+#### affinity_multiplier
+Only for the beyond map, it means the degree of character fit with character_affinity. Here should be a list of progress multiples of corresponding characters.
+
+#### chapter
+The chapter. 0 is the event chapter, 1 is the first chapter, and so on. In particular, 1001 is beyond challenge chapter.
+
+#### available_from
+The starting time of the available map, which is the UNIX timestamp.
+
+#### available_to
+The end time of the available map, which is the UNIX timestamp.
+
+#### is_repeatable
+Is the map allowed to crawling repeatedly?
+
+#### require_id
+The premise of entering a map.
+
+#### require_type
+The type of the premise of entering a map.
+
+#### require_value
+The number of the premise of entering a map.
+
+#### is_legacy
+Is it a legacy map?
+
+#### stamina_cost
+Stamina you spend each time. It doesn't really work.
+
+#### coordinate
+Location coordinates in the chapter.
+
+#### step_count
+Total steps.
+
+#### custom_bg
+Background picture.
+
+#### curr_position
+The current step position. Set it to 0. It doesn't really work.
+
+#### curr_capture
+The current step progress. Set it to 0. It doesn't really work.
+
+#### is_locked
+Is the map unlocked? Set it to false. It doesn't really work.
+
+#### steps
+Information of all steps. This is the most important part.
+
+##### position
+Step position, starting from 0, must be continuous.
+
+##### capture
+Progress required to crawl a step.
+
+##### items
+The step rewards, including **fragment**, **world_song**, **core**. Only fragments are useful for the local server.
+
+##### step_type
+The step type, including **plusstamina**, **randomsong**, **speedlimit**.
+
+##### plus_stamina_value
+When there is plusstamina in step_type, this represents the number of increased stamina. It doesn't really work.
+
+##### speed_limit_value
+When there is speedlimit in step_type, this represents the maximum allowable speed, which is 10 times of the actual value.
+
+##### restrict_type
+The restrict type of the step, including **song_id**, **pack_id**. The randomsong needs pack_id.
+
+##### restrict_id
+The restricts. It should be the song ID or song pack ID. The whole song package is **base**.
+
+##### restrict_ids
+The restricts. It should be some song IDs or song pack IDs, which is a list of strings.
+
+
+
 # Cilent
 ## Run
 1. Make sure that the server starts first and that all configurations are correct. It may be due to the program design of the Arcaea. If the connection is not correct, the Arcaea will automatically switch the connection mode, ignoring the proxy and connect to the official API. (Restart Arcaea to solve it)
@@ -75,7 +173,7 @@ After entering the partial SID of the song and selecting the difficulty, you can
 Here you can synchronize the old version of the database to the new version of the database and refresh the list of characters owned by players.  
 Uploadable files: arcaea_database.db & arcsong.db  
 Data that does not exist in the new database will be added and the existing data will not be changed.  
-Updated tables include best_score, friend, recent30, user.
+Updated tables include best_score, friend, recent30, user, user_world.
 > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
 
 ### Change the songs
