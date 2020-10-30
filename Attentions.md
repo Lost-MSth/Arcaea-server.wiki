@@ -22,8 +22,17 @@ Due to the lack of data, there are not many maps given, so you can capture the p
 - There must be rewards at the last step of the map, otherwise it may lead to the collapse of Arcaea.
 - Beyond map is different from other maps. Please refer to the official beyond maps and be more careful.
 
-## Songs download and unlock
-It must not work. For song unlocking, please consider using the cracked version of Arcaea.(You can **see** all songs, but you can't download the unlocked songs. Strangely, this version is easier to download in China than the official version.) For song downloading, please consider modifying the application to add song data, or borrowing other people's account to download all songs, or modifying data with root authority to add song data.
+## Songs unlock
+It must not work. For song unlocking, please consider using the cracked version of Arcaea.(You can **see** all songs, but you can't download the unlocked songs. Strangely, this version is easier to download in China than the official version.)
+> Since v1.3, some songs will be attempted to unlock, but all unlocking is not guaranteed.
+
+## Songs download
+For song downloading, please consider modifying the application to add song data, or borrowing other people's account to download all songs, or modifying data with root authority to add song data.  
+You can download customized songs since v1.4.
+- Please make sure the file name is correct and the file is complete.
+- Please make sure you have all the required files, including all missing difficulty charts and song files.
+- The chart file should check the number of notes, and the chart with too few notes cannot be downloaded.
+- It is forbidden to log in to the official server to upload the chart results after downloading the unofficial charts. If you account is banned, we have no responsibility under any circumstances.
 
 ## Login and register
 The email address will not be considered when registering. Please fill it in freely.
