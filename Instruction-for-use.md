@@ -133,7 +133,17 @@ The restricts. It should be the song ID or song pack ID. The whole song package 
 ##### restrict_ids
 The restricts. It should be some song IDs or song pack IDs, which is a list of strings.
 
+## About song download
+Since v1.4, you can download songs.  
+For those songs that need to be downloaded, you can provide files from the local server. Of course, you can add fanmade charts and other songs.  
+Put the required files into the folder named song SID, and then put it into the **database/songs** folder. There is a reference file in the folder, which is a short chart of the past difficulty of the song dement.  
+Arcaea will only download the files which are missing.
 
+### Chart file
+It must be <b>*.aff</b>. The number in the front represents difficulty. 0 to 3 represent past to beyond.
+
+### Song file
+It much be **base.ogg**. Remember to convert your file format.
 
 # Cilent
 ## Run
