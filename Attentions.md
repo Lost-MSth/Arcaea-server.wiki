@@ -10,8 +10,8 @@ Maintain a queue from left to right. Here are some rules:
 Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will give the default high chart constant to prevent the PTT from being unable to calculate. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
 
 ## Character
-- All characters are unlocked, but because there is no data, specific information about each role, including skills and values, cannot be given. All characters are treated as level 30 uncapped tairitsu.(It is good to look at them and it may be meanless to use them.)  
-- Of course, if there is a continuous update of the complete role data and skills, I will also modify the code to add it.
+- All characters are unlocked, but because there is no data, specific information about each role, such as values, cannot be given. All characters are treated as level 30 uncapped tairitsu.(It is good to look at them and it may be meanless to use them.)  
+- Since v1.5, character skills have been added.
 
 ## World
 Since v1.3, world mode is available and allowed to custom maps.  
@@ -31,6 +31,7 @@ For song downloading, please consider modifying the application to add song data
 You can download customized songs since v1.4.
 - Please make sure the file name is correct and the file is complete.
 - Please make sure you have all the required files, including all missing difficulty charts and song files.
+- For the case of downloading the whole package, you need to prepare the missing files of all songs in the package.
 - The chart file should check the number of notes, and the chart with too few notes cannot be downloaded.
 - It is forbidden to log in to the official server to upload the chart results after downloading the unofficial charts. If you account is banned, we have no responsibility under any circumstances.
 
