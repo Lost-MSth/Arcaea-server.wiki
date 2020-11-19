@@ -175,6 +175,9 @@ Here you can directly see the basic information of all players.
 ### All songs
 Here you can directly see the SIDs and English names of all songs, as well as the chart const for each difficulty.
 
+### All characters
+Here you can see the ID, name, skills, and values of all the characters directly.
+
 ### Single song chart tops
 After entering the partial SID of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the SID of BADTEK is badtek, and if you enter bad, you can find it.)
 
@@ -188,3 +191,9 @@ Updated tables include best_score, friend, recent30, user, user_world.
 
 ### Change the songs
 Here you can add or delete the song which you give a specified SID to the database. The chart const is a floating point number, such as 9.8. If there is no certain chart of some difficulty, please fill in -1 instead.
+
+### Change the characters
+Here you can modify the character skills and values to the database, and update the characters owned by users.
+
+### Change user information
+Here you can change user's memories.
