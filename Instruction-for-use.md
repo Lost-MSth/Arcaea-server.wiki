@@ -178,6 +178,9 @@ Here you can directly see the SIDs and English names of all songs, as well as th
 ### All characters
 Here you can see the ID, name, skills, and values of all the characters directly.
 
+### All items
+Here you can see the ID, type, availability, price, original price and discount period of all purchase items.
+
 ### Single song chart tops
 After entering the partial SID of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the SID of BADTEK is badtek, and if you enter bad, you can find it.)
 
@@ -186,7 +189,7 @@ After entering the partial SID of the song and selecting the difficulty, you can
 Here you can synchronize the old version of the database to the new version of the database and refresh the list of characters owned by players.  
 Uploadable files: arcaea_database.db & arcsong.db  
 Data that does not exist in the new database will be added and the existing data will not be changed.  
-Updated tables include best_score, friend, recent30, user, user_world.
+Updated tables include best_score, friend, recent30, user, user_world, user_item.
 > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
 
 ### Change the songs
@@ -195,5 +198,11 @@ Here you can add or delete the song which you give a specified SID to the databa
 ### Change the characters
 Here you can modify the character skills and values to the database, and update the characters owned by users.
 
+### Change the items
+Here, you can modify the purchase items to the database. For a single song, the discount is invalid; for a song pack, the availability is invalid.
+
 ### Change user information
 Here you can change user's memories.
+
+### Change user purchase information
+Here you can modify the whole purchase information of users.
