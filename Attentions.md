@@ -24,7 +24,8 @@ Due to the lack of data, there are not many maps given, so you can capture the p
 
 ## Songs unlock
 It must not work. For song unlocking, please consider using the cracked version of Arcaea.(You can **see** all songs, but you can't download the unlocked songs. Strangely, this version is easier to download in China than the official version.)
-> Since v1.3, some songs will be attempted to unlock, but all unlocking is not guaranteed.
+> Since v1.3, some songs will be attempted to unlock, but all unlocking is not guaranteed.  
+> Since v1.7, purchase system is available.
 
 ## Songs download
 For song downloading, please consider modifying the application to add song data, or borrowing other people's account to download all songs, or modifying data with root authority to add song data.  
@@ -45,6 +46,7 @@ The email address will not be considered when registering. Please fill it in fre
 
 ## Purchase and exchange code
 It is no use. The default memories are **114514**。
+> Since v1.7, purchase system is available. It also supports modifying some information, such as price and discount.
 
 ## Plot
 If it is downloaded from the server during synchronization, it will be unlocked by default. (probably)
