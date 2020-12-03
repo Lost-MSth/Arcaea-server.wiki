@@ -153,14 +153,14 @@ It much be **base.ogg**. Remember to convert your file format.
 If the connection is successful, some information should appear in the CMD window of server.
 
 ## Data synchronization
-- The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
+- The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server.
+- The background website allows cloud saves to be covered to best_score table. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
 - Data download is also supported, but please do not synchronize the data to the official server. In case of banning your account, we are not responsible.
-- Since the device number (**MopeMope**) is not recorded, it is necessary to select whether to upload or download data each time, and the synchronization of the score settlement interface will not be available.
 
 # Webpage
 V1.2 version adds a management web page, you can carry out some auxiliary operations. The web address is http:// IP : PORT /web (For example, the server port is 80 and the IP address is 192.168.1.2, so the webpage is http://192.168.1.2:80/web.）
 ## Login
-The default account is admin and the password is admin. Modification is not supported for the time being.
+The default account is admin and the password is admin.
 
 ## Abort game part
 ### Single player score
@@ -191,6 +191,9 @@ Uploadable files: arcaea_database.db & arcsong.db
 Data that does not exist in the new database will be added and the existing data will not be changed.  
 Updated tables include best_score, friend, recent30, user, user_world, user_item.
 > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
+
+### Update user saves
+Here you can synchronize the game cloud saves to best_score table. Please remember that it is an overlay action, so scores will not be compared.
 
 ### Change the songs
 Here you can add or delete the song which you give a specified SID to the database. The chart const is a floating point number, such as 9.8. If there is no certain chart of some difficulty, please fill in -1 instead.
