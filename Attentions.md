@@ -5,6 +5,7 @@ The calculation of PTT is mainly based on [Arcaea Chinese wiki](https://wiki.arc
 Maintain a queue from left to right. Here are some rules:
 1. If recent30 are not full, the new score will be put into the queue from the left and all of others will move to the right.
 2. If the total number of songs is less than 10 due to the new score, search for a score from the right to the left, to make the number of songs after refreshing recent30 is more than or equal to 10. If it cannot be found, exit the rightmost score; otherwise, exit the element found and move right to put the new score on the left.
+3. EX scores and Hard mode Track Lost scores will get a protection. If the change of recent30 will reduce PTT, it will remain unchanged.
 
 ### Chart constant
 Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will give the default high chart constant to prevent the PTT from being unable to calculate. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
@@ -40,13 +41,13 @@ You can download customized songs since v1.4.
 The email address will not be considered when registering. Please fill it in freely.
 
 ## Data synchronization
-- The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
+- The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server.
+- The background website allows cloud saves to be covered to best_score table. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
 - Data download is also supported, but please do not synchronize the data to the official server. In case of banning your account, we are not responsible.
-- Since the device number (The default device name is **MopeMope**.) is not recorded, it is necessary to select whether to upload or download data each time, and the synchronization of the score settlement interface will not be available.
 
 ## Purchase and exchange code
-It is no use. The default memories are **114514**。
-> Since v1.7, purchase system is available. It also supports modifying some information, such as price and discount.
+It is no use. The default number of memories are **114514**.
+> Since v1.7, purchase system is available. It also supports modifying some information, such as price and discount. The default number of memories is **0**.
 
 ## Plot
 If it is downloaded from the server during synchronization, it will be unlocked by default. (probably)
