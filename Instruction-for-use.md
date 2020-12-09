@@ -189,7 +189,7 @@ After entering the partial SID of the song and selecting the difficulty, you can
 Here you can synchronize the old version of the database to the new version of the database and refresh the list of characters owned by players.  
 Uploadable files: arcaea_database.db & arcsong.db  
 Data that does not exist in the new database will be added and the existing data will not be changed.  
-Updated tables include best_score, friend, recent30, user, user_world, user_item.
+Updated tables include best_score, friend, recent30, user, user_world, user_item, user_save, login, present, user_present.
 > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
 
 ### Update user saves
