@@ -181,6 +181,9 @@ Here you can see the ID, name, skills, and values of all the characters directly
 ### All items
 Here you can see the ID, type, availability, price, original price and discount period of all purchase items.
 
+### All presents
+Here you can directly see the ID, expiration time, description and items of all presents.
+
 ### Single song chart tops
 After entering the partial SID of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the SID of BADTEK is badtek, and if you enter bad, you can find it.)
 
@@ -209,3 +212,10 @@ Here you can change user's memories.
 
 ### Change user purchase information
 Here you can modify the whole purchase information of users.
+
+### Change the presents
+Here you can add or delete the present.  
+The ID is the unique identification of the present; the description is the information displayed in the login interface, which should not be too long; the expiration time will limit the distribution of the present, and the expired reward will not be distributed; the items is the content of the present, including memories or fragments and some other things. Here, only memories and fragments are allowed to be added, and other contents will not be processed. In addition, it should be noted that although you can fill in more than one item, the client only displays the first item. For the reward added by background, that is, the priority of memories is higher than that of fragments.
+
+### Deliver the presents
+Here you can deliver a present to the player individually or in batches. The present can be received only once when the players log in.

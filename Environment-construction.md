@@ -10,7 +10,7 @@ Use pip provided by Python for installation.
 pip install flask
 ```
 # Client
-In order to make the URL redirection, there are many methods, including DNS hijacking, man in the middle attack and so on. Here is a feasible scheme, using Charles.
+In order to make the URL redirection, there are many methods, including DNS hijacking, man in the middle attack, modifying the apk and so on. Here is a feasible scheme, using Charles.
 ## Charles
 > I use Charles 4.5.6. Please find the cracked one by yourself if you need.
 

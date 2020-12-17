@@ -49,6 +49,14 @@ The email address will not be considered when registering. Please fill it in fre
 It is no use. The default number of memories are **114514**.
 > Since v1.7, purchase system is available. It also supports modifying some information, such as price and discount. The default number of memories is **0**.
 
+## Present
+Since v1.9, present system has been added, allowing some presents to be set up in the background, although it seems useless.  
+- Please simplify the reward description. If it is too long, it will not be displayed completely on the client.
+- The present items only support memories and fragments. Of course, other things can be added. However, if the items added are incorrect, it will cause the client to flash back.
+- Only the first item of the present items will be processed by the client.
+- Expired presents will not be distributed.
+- Presents can only be claimed once when logging in.
+
 ## Plot
 If it is downloaded from the server during synchronization, it will be unlocked by default. (probably)
 
