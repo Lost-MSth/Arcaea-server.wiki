@@ -5,10 +5,10 @@ The calculation of PTT is mainly based on [Arcaea Chinese wiki](https://wiki.arc
 Maintain a queue from left to right. Here are some rules:
 1. If recent30 are not full, the new score will be put into the queue from the left and all of others will move to the right.
 2. If the total number of songs is less than 10 due to the new score, search for a score from the right to the left, to make the number of songs after refreshing recent30 is more than or equal to 10. If it cannot be found, exit the rightmost score; otherwise, exit the element found and move right to put the new score on the left.
-3. EX scores and Hard mode Track Lost scores will get a protection. If the change of recent30 will reduce PTT, it will remain unchanged.
+3. EX scores, Hard mode Track Lost scores and initial scores will get a protection. If the change of recent30 will reduce PTT, it will remain unchanged. In addition, if the score is higher than that of the same chart in recent30, it will refresh the old score from the earliest record.
 
 ### Chart constant
-Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will give the default high chart constant to prevent the PTT from being unable to calculate. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
+Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will consider the song unrank, and the rating is set to 0 by default, which will not be added in recent30. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
 
 ## Character
 - All characters are unlocked, but because there is no data, specific information about each role, such as values, cannot be given. All characters are treated as level 30 uncapped tairitsu.(It is good to look at them and it may be meanless to use them.)  
@@ -45,7 +45,7 @@ The email address will not be considered when registering. Please fill it in fre
 - The background website allows cloud saves to be covered to best_score table. Note that the upload will directly cover the best score sheet and there is no recent30 data, so the updated PTT will be inaccurate.
 - Data download is also supported, but please do not synchronize the data to the official server. In case of banning your account, we are not responsible.
 
-## Purchase and exchange code
+## Purchase
 It is no use. The default number of memories are **114514**.
 > Since v1.7, purchase system is available. It also supports modifying some information, such as price and discount. The default number of memories is **0**.
 
@@ -56,6 +56,12 @@ Since v1.9, present system has been added, allowing some presents to be set up i
 - Only the first item of the present items will be processed by the client.
 - Expired presents will not be distributed.
 - Presents can only be claimed once when logging in.
+
+## Redeem code
+Since v2.0, redeem code system has been added, allowing some items to be set up in the background, although it seems useless.  
+- The redeem code will not expire at present.
+- The redeem code items only support memories and fragments at present.
+- All of redeem code items will be processed.
 
 ## Plot
 If it is downloaded from the server during synchronization, it will be unlocked by default. (probably)

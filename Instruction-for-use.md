@@ -184,6 +184,9 @@ Here you can see the ID, type, availability, price, original price and discount 
 ### All presents
 Here you can directly see the ID, expiration time, description and items of all presents.
 
+### All redeem codes
+Here you can directly see redeem codes, type, items and users who use the redeem code.
+
 ### Single song chart tops
 After entering the partial SID of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the SID of BADTEK is badtek, and if you enter bad, you can find it.)
 
@@ -191,9 +194,16 @@ After entering the partial SID of the song and selecting the difficulty, you can
 ### Update databases
 Here you can synchronize the old version of the database to the new version of the database and refresh the list of characters owned by players.  
 Uploadable files: arcaea_database.db & arcsong.db  
-Data that does not exist in the new database will be added and the existing data will not be changed.  
-Updated tables include best_score, friend, recent30, user, user_world, user_item, user_save, login, present, user_present.
+Data that does not exist in the new database will be added and the existing duplicate data will also be changed.  
+Updated tables include best_score, friend, recent30, user, user_world, user_item, user_save, login, present, user_present, item, redeem, user_redeem.
 > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
+
+### Change user password
+Here you can modify the user's password. Note that the password length is 8 to 20 digits, and there is no background check. If you enter a password that cannot be entered by the client, you may not be able to log in.
+
+### Ban the user
+Here you can ban specific users, or delete all the scores of a user, including best_score and recent30, as well as recentdata, but not cloud saves.  
+Changing the user's password can unseal the user.
 
 ### Update user saves
 Here you can synchronize the game cloud saves to best_score table. Please remember that it is an overlay action, so scores will not be compared.
@@ -219,3 +229,8 @@ The ID is the unique identification of the present; the description is the infor
 
 ### Deliver the presents
 Here you can deliver a present to the player individually or in batches. The present can be received only once when the players log in.
+
+### Change the redeem codes
+Redeem codes can be added or deleted here. There are two types of redeem codes, which can only be used once or each user can use once.  
+When the redeem codes are randomly generated, the length is fixed at 10 bits, and the specified generation length is 10-20 bits.  
+The amount of random generation should not be too many, otherwise the background query interface is likely to get stuck.
