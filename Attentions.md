@@ -24,9 +24,9 @@ Due to the lack of data, there are not many maps given, so you can capture the p
 - Beyond map is different from other maps. Please refer to the official beyond maps and be more careful.
 
 ## Songs unlock
-It must not work. For song unlocking, please consider using the cracked version of Arcaea.(You can **see** all songs, but you can't download the unlocked songs. Strangely, this version is easier to download in China than the official version.)
-> Since v1.3, some songs will be attempted to unlock, but all unlocking is not guaranteed.  
-> Since v1.7, purchase system is available.
+- Since v1.3, some songs will be attempted to unlock, but all unlocking is not guaranteed.  
+- Since v1.7, purchase system is available.
+- Other songs can be unlocked by using cloud save synchronization.
 
 ## Songs download
 For song downloading, please consider modifying the application to add song data, or borrowing other people's account to download all songs, or modifying data with root authority to add song data.  
@@ -39,6 +39,10 @@ You can download customized songs since v1.4.
 
 ## Login and register
 The email address will not be considered when registering. Please fill it in freely.
+
+### Multi device login
+Since v2.2, multi device login has been added. However, please try not to use it if unnecessary, so as to avoid some strange problems.  
+Multi device login also includes multi application coexistence login of the same device.
 
 ## Data synchronization
 - The server supports data synchronization and does not check the data. It is fully allowed to download data from the official server and upload it to the local server.
@@ -86,11 +90,23 @@ It works normally, but it seems to be useless.
 - Android 7 and above or IOS have more complex settings, please refer to the instructions.
 
 # Server construction and program design
+
+## Flask
+### HTTPS
+Flash supports SSL. If necessary, please open it by yourself.
+
+### Front end
+The front end is designed with Jinja2, of course, without any beautification. The CSS file comes from the official template.  
+In order to be compatible with a variety of situations, the web design is very primitive and did not use the front-end and back-end separation mode, without anything like JS.
+
 ## Database
-There may be something not good enough with the database. There are almost no data constraints, no functions and triggers, and no views. The efficiency is worrying, and the security is equal to zero.
+In order to be compatible with all kinds of situations, SQLite is used.  
+There may be something not good enough with the database, but it should basically meet the BC paradigm. There are almost no data constraints, no functions and triggers, and no views. The efficiency is worrying, and the security is equal to zero.
 
 ## Log
-There are no records and logs, and I don't know what the server received. Ha ha ha ha.
+There are no records and logs, and I don't know what the server received. Ha ha ha ha.  
+There can be logs.
 
 ## Code
+It mainly adopts process oriented programming.  
 Some request urls of Arcaea are very strange because they have double slashes. In order to prevent the redirection from getting the package back, it uses a very stupid solution. See the source code if you need.

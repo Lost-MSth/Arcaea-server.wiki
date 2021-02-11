@@ -1,6 +1,6 @@
 # Server
 ## Run
-1. Put the folder anywhere in the computer and open **setting.ini**. Set HOST to the local IP address and PORT to the port previously set in the redirection section of Charles (80 or 81 or 8080 is recommended). Be careful of port conflicts.
+1. Put the folder anywhere in the computer and open **setting.py**. Set HOST to the local IP address and PORT to the port previously set in the redirection section of Charles (80 or 81 or 8080 is recommended). Be careful of port conflicts.
 2. Open Charles and configure it correctly.
 3. Click **run.bat** to run. Please do not click on the interface, in order to avoid the server stuck because of entering the selected state. (Press Enter to cancel the selection)  
 
