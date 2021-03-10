@@ -1,4 +1,5 @@
 # Server
+Take Windows as an example.
 ## Operating System
 The server has only been tested on Windows 10 platform, and it is not clear whether it can run on Linux or Mac OS.
 ## Python 3

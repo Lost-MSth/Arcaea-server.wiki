@@ -104,8 +104,7 @@ In order to be compatible with all kinds of situations, SQLite is used.
 There may be something not good enough with the database, but it should basically meet the BC paradigm. There are almost no data constraints, no functions and triggers, and no views. The efficiency is worrying, and the security is equal to zero.
 
 ## Log
-There are no records and logs, and I don't know what the server received. Ha ha ha ha.  
-There can be logs.
+Since v2.3, error logs will be recorded, and you can set up in the configuration file to record more detailed logs.
 
 ## Code
 It mainly adopts process oriented programming.  
