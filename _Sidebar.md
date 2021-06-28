@@ -1,6 +1,6 @@
 ## API documentation
 
-* [API Reference V1](/API_document)
+* [API Reference V1](/Lost-MSth/Arcaea-server/wiki/API_document)
   * [/users](/)
   * [/songs](/)
   * [/scores](/)
@@ -8,11 +8,11 @@
 
 ## Instruction for use
 
-* [中文](/使用说明)
-* [English](/Instruction-for-use)
+* [中文](/Lost-MSth/Arcaea-server/wiki/使用说明)
+* [English](/Lost-MSth/Arcaea-server/wiki/Instruction-for-use)
 
 
 ## Attention
 
-* [中文](/注意)
-* [English](/Attentions)
+* [中文](/Lost-MSth/Arcaea-server/wiki/注意)
+* [English](/Lost-MSth/Arcaea-server/wiki/Attentions)
