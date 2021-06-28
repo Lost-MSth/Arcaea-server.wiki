@@ -1,6 +1,6 @@
 ## API documentation
 
-* [API Reference V1](/Lost-MSth/Arcaea-server/wiki/API_document)
+* [API Reference V1](/Lost-MSth/Arcaea-server/wiki/API-document)
   * [/users](/)
   * [/songs](/)
   * [/scores](/)
