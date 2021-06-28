@@ -11,21 +11,22 @@ Maintain a queue from left to right. Here are some rules:
 Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will consider the song unrank, and the rating is set to 0 by default, which will not be added in recent30. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
 
 ### Global rank
-I set it 114514, and I'm still looking for a right algorithm.
+It is based on the sum of the user's highest scores of the **FTR** and **BYD** charts whose chart consts in the song database are bigger than 0.
 
 ## Character
 - All characters are unlocked, and they are all in the full state.
 - Since v1.5, character skills have been added.
+- Since v2.5, the character system has been improved, including level up, uncapping and other mechanisms.
 
 ## World
 Since v1.3, world mode is available and allowed to custom maps.  
-Due to the lack of data, there are not many maps given, so you can capture the packages and add them by yourself. In the event chapter, two self-made circular maps are given. One can enjoy the pleasure of getting the fragments, and the other is happy to some other extent. (lol)
+Due to the lack of data, there are not many maps given, so you can capture the packages and add them by yourself. In the event chapter, several self-made circular maps are given, which can be used as a reference.
 
 ### Tips
 - Map configuration must be correct. You can refer to the official maps to make your self maps.
 - There must be rewards at the last step of the map, otherwise it may lead to the collapse of Arcaea.
+- If it is a song unlock reward, please ensure that Arcaea has the song, otherwise it may lead to the collapse of Arcaea.
 - Beyond map is different from other maps. Please refer to the official beyond maps and be more careful.
-- World model rewards will not be given out because there is no need.
 
 ## Songs unlock
 - Since v1.3, some songs will be attempted to unlock, but all unlocking is not guaranteed.  
@@ -62,7 +63,8 @@ It is no use. The default number of memories are **114514**.
 ## Present
 Since v1.9, present system has been added, allowing some presents to be set up in the background, although it seems useless.  
 - Please simplify the reward description. If it is too long, it will not be displayed completely on the client.
-- The present items only support memories and fragments. Of course, other things can be added. However, if the items added are incorrect, it will cause the client to flash back.
+- Under v2.6, the present items only support memories and fragments.
+- Adding pack items will cause the client to flash back.
 - Only the first item of the present items will be processed by the client.
 - Expired presents will not be distributed.
 - Presents can only be claimed once when logging in.
@@ -70,11 +72,12 @@ Since v1.9, present system has been added, allowing some presents to be set up i
 ## Redeem code
 Since v2.0, redeem code system has been added, allowing some items to be set up in the background, although it seems useless.  
 - The redeem code will not expire at present.
-- The redeem code items only support memories and fragments at present.
+- Under v2.6, the redeem code items only support memories and fragments.
 - All of redeem code items will be processed.
+> At present, the client seems to have no feedback, but the reward items can be handled correctly by the server.
 
 ## Plot
-If it is downloaded from the server during synchronization, it will be unlocked by default. (probably)
+When using full unlock cloud saves, if it is downloaded from the server during synchronization, it will be unlocked by default. (probably)
 
 ## Friends
 - Use it normally. The default max number of friends is 50. (probably available)
@@ -115,4 +118,3 @@ Since v2.3, error logs will be recorded, and you can set up in the configuration
 
 ## Code
 It mainly adopts process oriented programming.  
-Some request urls of Arcaea are very strange because they have double slashes. In order to prevent the redirection from getting the package back, it uses a very stupid solution. See the source code if you need.
