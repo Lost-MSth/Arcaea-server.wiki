@@ -86,6 +86,9 @@ When using full unlock cloud saves, if it is downloaded from the server during s
 ## Ranking
 It works normally, but it seems to be useless.
 
+## Link Play
+Since v2.8, link play system is available. There may be various strange bugs. Please use it with caution.
+
 # Operation and environment construction
 ## Server
 - After running, please do not click the contents in the CMD window, so as not to enter the selected state and jam the server. (press enter to cancel the selected state)
