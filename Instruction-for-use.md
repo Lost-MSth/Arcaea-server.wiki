@@ -13,26 +13,28 @@ In the **database** folder, you can find a py file, which is the database initia
 The **arcsong.db** in **database** folder is the song database, and you can change it via a sqlite operating software like **sqlite3**. You also can use other softwares which have GUI.  
 The **sqlite3.exe** is in the **tools** folder.
 
+> Since `v2.9`, the song database `arcsong.db` will merge into `arcaea_database.db`, and the initial data is no longer provided. You can use `update_song.py` under the `tools` folder to do data migration.
+
 ### How to do it via sqlite3
 1. Make the exe file in the **database** folder, and run it.  
 2. Use `.open arcsong.db` to open the database at first.
-3. Use `insert into songs(sid,name_en,rating_pst,rating_prs,rating_ftr,rating_byn) values('goodtek','GOODTEK (Arcaea Edit)',40,65,93,98);` to add the song which is not in the database. (GOODTEK is already in the database, you know.)
+3. Use `insert into chart(song_id,name,rating_pst,rating_prs,rating_ftr,rating_byn) values('goodtek','GOODTEK (Arcaea Edit)',40,65,93,98);` to add the song which is not in the database. (GOODTEK is already in the database, you know.)
 
-> **sid** means the unique name to show what the song is. (Use '' or "" to show it is a text value.)  
+> **song_id** means the unique name to show what the song is. (Use '' or "" to show it is a text value.)  
 >  
 > **rating_(pst/prs/ftr/byn)** means the define number(chart const) of the song. (pst=past prs=present ftr=future byn=beyond)  
 > The value is ten times of the chart const. (For example, 98 means it is 9.8 and if the song doesn't have a beyond chart, the value should be -1.)
 >  
-> **name_en** is not important and you can fill it at random, but you must fill it or there will be an error. (Use '' or "" to show it is a text value.)
+> **name** is not important and you can fill it at random. (Use '' or "" to show it is a text value.)
 > 
-> Only the define number(chart const) and sid of the song is neccessary. You don't need to add other information. (The song database is from another github repository, so it has many things the server doesn't care.)
+> Only the define number(chart const) and `song_id` of the song is neccessary. You don't need to add other information. ~~(The song database is from another github repository, so it has many things the server doesn't care.)~~
 
-4. If you want to do other things with the datebase, you can refer to any websites or books which teach you sql language.  
+1. If you want to do other things with the datebase, you can refer to any websites or books which teach you sql language.  
 Here is some useful command.  
-Delete one: `delete from songs where sid='goodtek';`  
-Change one: `update songs set rating_byn=100 where sid='goodtek';`  
-Find one: `select * from songs where sid='goodtek';`  
-Find all (It's better not to use it.): `select * from songs;`  
+Delete one: `delete from chart where song_id='goodtek';`  
+Change one: `update chart set rating_byn=100 where song_id='goodtek';`  
+Find one: `select * from chart where song_id='goodtek';`  
+Find all (It's better not to use it.): `select * from chart;`  
 
 > You may need to remember what you add to the database, because if there is an update of the song database, you need to add it again.
 > In v1.2 and later version, you can use the administration webpage to update and change it.
@@ -45,7 +47,7 @@ The map data is in **database/map**, saving in **json** format. You can modify t
 ## About song download
 Since v1.4, you can download songs.  
 For those songs that need to be downloaded, you can provide files from the local server. Of course, you can add fanmade charts and other songs.  
-Put the required files into the folder named song SID, and then put it into the **database/songs** folder. There is a reference file in the folder, which is a short chart of the past difficulty of the song dement.  
+Put the required files into the folder named song song_id, and then put it into the **database/songs** folder. There is a reference file in the folder, which is a short chart of the past difficulty of the song dement.  
 Arcaea will only download the files which are missing.
 
 ### Chart file
@@ -71,7 +73,7 @@ Enter Username or Usercode to find the player information, including best30 and 
 Here you can directly see the basic information of all players.
 
 ### All songs
-Here you can directly see the SIDs and English names of all songs, as well as the chart const for each difficulty.
+Here you can directly see the song_ids and English names of all songs, as well as the chart const for each difficulty.
 
 ### All characters
 Here you can see the ID, name, skills, and values of all the characters directly.
@@ -89,7 +91,7 @@ Here you can directly see the ID, expiration time, description and items of all 
 Here you can directly see redeem codes, items and users who use the redeem code.
 
 ### Single song chart tops
-After entering the partial SID of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the SID of BADTEK is badtek, and if you enter bad, you can find it.)
+After entering the partial song_id of the song and selecting the difficulty, you can query the leaderboard indistinctly. (For example, the song_id of BADTEK is badtek, and if you enter bad, you can find it.)
 
 ## Abort system part
 ### Update databases
@@ -99,7 +101,7 @@ Data that does not exist in the new database will be added and the existing dupl
 Updated tables include best_score, friend, recent30, user, user_world, item, user_item, purchase, purchase_item, user_save, login, present, user_present, present_item, redeem, user_redeem, redeem_item, role, user_role, power, power_role, api_auth, user_char, character.
   > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
 
-- Here you can refresh the hash values of all the files stored in the songs folder in the database. The purpose is to deal with the updating of songs' files.
+- Here you can refresh the hash values of all the files stored in the chart folder in the database. The purpose is to deal with the updating of songs' files.
 
 - Here you can refresh the ratings of all scores in the database. The purpose is to deal with the updating of songs' chart consts.
 
@@ -117,7 +119,7 @@ Here you can clear the scores. For example, clear all the scores of a user, clea
 Here you can synchronize the game cloud saves to best_score table. Please remember that it is an overlay action, so scores will not be compared.
 
 ### Change the songs
-Here you can add or delete the song which you give a specified SID to the database. The chart const is a floating point number, such as 9.8. If there is no certain chart of some difficulty, please fill in -1 instead.
+Here you can add or delete the song which you give a specified song_id to the database. The chart const is a floating point number, such as 9.8. If there is no certain chart of some difficulty, please fill in -1 instead.
 
 ### Change the characters
 Here you can modify the character skills to the database, and update the characters owned by users.

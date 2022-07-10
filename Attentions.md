@@ -8,7 +8,7 @@ Maintain a queue from left to right. Here are some rules:
 3. EX scores, Hard mode Track Lost scores and initial scores will get a protection. If the change of recent30 will reduce PTT, it will remain unchanged. In addition, if the score is higher than that of the same chart in recent30, it will refresh the old score from the earliest record.
 
 ### Chart constant
-Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases). If some songs are missing, the server will consider the song unrank, and the rating is set to 0 by default, which will not be added in recent30. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
+~~Song database comes from [BotArcAPI releases](https://github.com/TheSnowfield/BotArcAPI/releases).~~ If some songs are missing, the server will consider the song unrank, and the rating is set to 0 by default, which will not be added in recent30. Please add chart constant of some songs in the database by yourself. Of course, you can add some self-made charts.
 
 ### Global rank
 It is based on the sum of the user's highest scores of the **FTR** and **BYD** charts whose chart consts in the song database are bigger than 0.
@@ -89,6 +89,9 @@ It works normally, but it seems to be useless.
 ## Link Play
 Since v2.8, link play system is available. There may be various strange bugs. Please use it with caution.
 
+## Course Mode
+Since `v2.9`, the course mode is available.
+
 # Operation and environment construction
 ## Server
 - After running, please do not click the contents in the CMD window, so as not to enter the selected state and jam the server. (press enter to cancel the selected state)
@@ -118,6 +121,3 @@ There may be something not good enough with the database, but it should basicall
 
 ## Log
 Since v2.3, error logs will be recorded, and you can set up in the configuration file to record more detailed logs.
-
-## Code
-It mainly adopts process oriented programming.  
