@@ -16,3 +16,6 @@
 
 * [中文](/Lost-MSth/Arcaea-server/wiki/注意)
 * [English](/Lost-MSth/Arcaea-server/wiki/Attentions)
+
+## Q&A
+* [中文/English](/Lost-MSth/Arcaea-server/wiki/Q&A)
