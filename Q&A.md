@@ -85,11 +85,11 @@ If you mean that there are some errors which affect the playing experience, that
 ***
 ### `Android` device is ok, but why `iOS` device is not ok? 安卓设备可以，但`iOS`设备为什么不行？
 
-Hmmm... That is because the clients are actually not the same, even if they are the same version. The client of `iOS` devices is stricter to the data from the server and the network connection must be `https`.
+Hmmm... That is because the clients are actually not the same, even if they are the same version. The client of `iOS` devices is stricter to the data from the server and the network connection must be `https` when downloading.
 
 In addition, I don't have an `iOS` device to test, so there may be surely more bugs.
 
-呃，事实上就算版本一致，两个系统的客户端也是不一样的，`iOS`那边对服务器发来的数据更加严格，以及网络连接上必须是`https`
+呃，事实上就算版本一致，两个系统的客户端也是不一样的，`iOS`那边对服务器发来的数据更加严格，以及下载时网络连接上必须是`https`
 
 而且我没有`iOS`设备，没法测试，所以确实会有更多问题
 
@@ -111,13 +111,25 @@ First and foremost, make sure that the files are complete. A song pack should ha
 
 There is a strange mechanism that a very **small** file will not be accepted by the client. Don't occupy a space with an empty file.
 
+Additionally, you had better not change song files when the server is running. If you did, please refresh the hash data.
+
+Please make sure that the `songlist` file of the client is correct.
+
 Another annoying mechanism is that `free` pack cannot be used to download songs, but only downloading `beyond` charts are ok.
+
+Well, if just the `iOS` devices have this problem, try to change the connection to `https`.
 
 首先最重要的是确保文件齐全，曲包要包含里面所有曲目的数据，歌曲要包含所有难度谱面的数据（除了`beyond`难度）
 
 有个有点奇葩的机制就是**小**文件不会被客户端接收，所以不要用空文件占位
 
+另外，你最好别在服务端运行时改文件，否则请刷新文件哈希值
+
+请确保客户端`songlist`文件正确
+
 另一个气人的点就是`free`包不能用于曲目下载，当然只下载`beyond`谱面是可以的
+
+嗯，如果就iOS设备有问题，那需要`https`
 
 
 ***
