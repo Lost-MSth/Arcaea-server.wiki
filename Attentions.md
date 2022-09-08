@@ -87,7 +87,7 @@ When using full unlock cloud saves, if it is downloaded from the server during s
 It works normally, but it seems to be useless.
 
 ## Link Play
-Since v2.8, link play system is available. There may be various strange bugs. Please use it with caution.
+Since `v2.8`, link play system is available. There may be various strange bugs. Please use it with caution.
 
 ## Course Mode
 Since `v2.9`, the course mode is available.

@@ -11,10 +11,8 @@ For instance:
 GET /api/v1/users/2000001/best HTTP/1.1
 Content-Length: 113
 Host: 192.168.1.101
-User-Agent: Python-urllib/3.7
 Accept: application/json; charset=utf-8
 Content-Type: application/json;charset=utf-8
-Accept-Encoding: gzip
 Token: 123
 Connection: close
 

@@ -1,10 +1,30 @@
 # Server
+Take Windows as an example, Linux can refer to [#64](https://github.com/Lost-MSth/Arcaea-server/issues/64#issuecomment-1200144813).
+
+## Environment construction
+
+### Operating system
+The server has only been tested on `Windows 10` & `Windows 11` platform. Logically speaking, it can be run on any platform with the sufficient permissions and the ability to run `python` code.
+
+### Python 3
+Installation and environment variable configuration of Python 3 are omitted here.  
+> The program runs successfully in Python 3.7.
+
+### Python module
+Use `pip` provided by Python for installation.  
+```
+pip install -r requirements.txt
+```
+
+
 ## Run
 1. Put the folder anywhere in the computer and open **setting.py**. Set HOST to the local IP address and PORT to the open port (80 or 81 or 8080 is recommended). Be careful of port conflicts.
-2. If you choose to use Charles, please configure it correctly.
+2. ~~If you choose to use Charles, please configure it correctly.~~
 3. Click **run.bat** to run. Please do not click on the interface, in order to avoid the server stuck because of entering the selected state. (Press Enter to cancel the selection)  
 
 It is no need to care about other information in the CMD window. If there is **Running on ...... (Press CTRL+C to quit)**, the server runs successfully.
+
+> The above is the simplest way to run the server code. If you need a deployment scheme, please refer to the official document of Flask.
 
 ## Initialize database
 In the **database** folder, you can find a py file, which is the database initialization program. If you need to delete all user data, you can delete **arcaea_database.db** and then run **database_initialize.py**.
@@ -16,8 +36,10 @@ The **sqlite3.exe** is in the **tools** folder.
 > Since `v2.9`, the song database `arcsong.db` will merge into `arcaea_database.db`, and the initial data is no longer provided. You can use `update_song.py` under the `tools` folder to do data migration.
 
 ### How to do it via sqlite3
+> In v1.2 and later version, you can use the administration webpage to update and change it.
+> 
 1. Make the exe file in the **database** folder, and run it.  
-2. Use `.open arcsong.db` to open the database at first.
+2. Use `.open arcaea_database.db` to open the database at first.
 3. Use `insert into chart(song_id,name,rating_pst,rating_prs,rating_ftr,rating_byn) values('goodtek','GOODTEK (Arcaea Edit)',40,65,93,98);` to add the song which is not in the database. (GOODTEK is already in the database, you know.)
 
 > **song_id** means the unique name to show what the song is. (Use '' or "" to show it is a text value.)  
@@ -36,28 +58,35 @@ Change one: `update chart set rating_byn=100 where song_id='goodtek';`
 Find one: `select * from chart where song_id='goodtek';`  
 Find all (It's better not to use it.): `select * from chart;`  
 
-> You may need to remember what you add to the database, because if there is an update of the song database, you need to add it again.
-> In v1.2 and later version, you can use the administration webpage to update and change it.
-
 
 ## About world mode
 Since v1.3, world mode will be available. Here is the way to customize maps.  
-The map data is in **database/map**, saving in **json** format. You can modify them with a text editor, but pay attention to the format.
+The map data is in `database/map`, saving in **json** format. You can modify them with a text editor, but pay attention to the format.
 
 ## About song download
 Since v1.4, you can download songs.  
 For those songs that need to be downloaded, you can provide files from the local server. Of course, you can add fanmade charts and other songs.  
-Put the required files into the folder named song song_id, and then put it into the **database/songs** folder. There is a reference file in the folder, which is a short chart of the past difficulty of the song dement.  
+Put the required files into the folder named song song_id, and then put it into the `database/songs` folder. There is a reference file in the folder, which is a short chart of the past difficulty of the song dement.  
 Arcaea will only download the files which are missing.
 
+Optionally, you can put `songlist` in the `database/songs` folder, in order to allow the client to download only the `3.aff`. Refer to the following issue for details: [#60](https://github.com/Lost-MSth/Arcaea-server/issues/60)
+
 ### Chart file
-It must be <b>*.aff</b>. The number in the front represents difficulty. 0 to 3 represent past to beyond.
+It must be `*.aff`. The number in the front represents difficulty. 0 to 3 represent past to beyond.
 
 ### Song file
-It much be **base.ogg**. Remember to convert your file format.
+It much be `base.ogg`. Remember to convert your file format.
 
+### Additional file
+Only and only `3.ogg`, `video.mp4`, `video_audio.ogg` are available.
 
 # Webpage
+> **Tips**:
+> 1. The document may be out of date.
+> 2. The web page based on back-end rendering may not be updated any more, and some data can be directly modified in the database
+instead.
+
+
 V1.2 version adds a management web page, you can carry out some auxiliary operations. The web address is http:// IP : PORT /web (For example, the server port is 80 and the IP address is 192.168.1.2, so the webpage is http://192.168.1.2:80/web.）
 ## Login
 The default account is admin and the password is admin.
@@ -96,7 +125,7 @@ After entering the partial song_id of the song and selecting the difficulty, you
 ## Abort system part
 ### Update databases
 - Here you can synchronize the old version of the database to the new version of the database and refresh the list of full characters owned by players.  
-Uploadable files: arcaea_database.db & arcsong.db  
+Uploadable files: arcaea_database.db  
 Data that does not exist in the new database will be added and the existing duplicate data will also be changed.  
 Updated tables include best_score, friend, recent30, user, user_world, item, user_item, purchase, purchase_item, user_save, login, present, user_present, present_item, redeem, user_redeem, redeem_item, role, user_role, power, power_role, api_auth, user_char, character.
   > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
