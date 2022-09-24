@@ -26,14 +26,30 @@ It is no need to care about other information in the CMD window. If there is **R
 
 > The above is the simplest way to run the server code. If you need a deployment scheme, please refer to the official document of Flask.
 
+### Run a stand-alone Link Play server
+> If you don't need to run it stand-alone, just ensure that the ports are correct.
+
+When both `linkplay_server` folder and `run_linkplay_server.py` file exist, the Link Play server(hereinafter referred to as "sub service") is able to be run stand-alone. At this time, pay attention to the communication settings of the two servers.
+
+- The main server setting file is `setting.py`. Please make sure that the settings are correct, including the address(`LINKPLAY_HOST`), the TCP port and the communication authentication(`LINKPLAY_AUTHENTICATION`) of the sub server based on the main server, the UDP port and the address(`LINKPLAY_DISPLAY_HOST`) open to the public at the sub server.
+
+- The sub server setting file is `linkplay_server/config.py`,  where two ports and communication authentication(`AUTHENTICATION`) should be consistent with the settings of the main server.
+
 ## Initialize database
 In the **database** folder, you can find a py file, which is the database initialization program. If you need to delete all user data, you can delete **arcaea_database.db** and then run **database_initialize.py**.
 
+
 ## About song database
-The **arcsong.db** in **database** folder is the song database, and you can change it via a sqlite operating software like **sqlite3**. You also can use other softwares which have GUI.  
+~~The **arcsong.db** in **database** folder is the song database~~, and you can change it via a sqlite operating software like **sqlite3**. You also can use other softwares which have GUI.  
 The **sqlite3.exe** is in the **tools** folder.
 
-> Since `v2.9`, the song database `arcsong.db` will merge into `arcaea_database.db`, and the initial data is no longer provided. You can use `update_song.py` under the `tools` folder to do data migration.
+
+### Import song data
+Since `v2.9`, the song database `arcsong.db` will merge into `arcaea_database.db`, and the initial data is no longer provided. You can use `update_song.py` under the `tools` folder to do data migration or import.
+
+At present, both old and new version of `arcsong.db` are supported.
+
+[Data source](https://github.com/Arcaea-Infinity/ArcaeaSongDatabase)
 
 ### How to do it via sqlite3
 > In v1.2 and later version, you can use the administration webpage to update and change it.
