@@ -18,11 +18,11 @@ pip install -r requirements.txt
 
 
 ## Run
-1. Put the folder anywhere in the computer and open **setting.py**. Set HOST to the local IP address and PORT to the open port (80 or 81 or 8080 is recommended). Be careful of port conflicts.
+1. Put the folder anywhere in the computer. Then refer to `config.example.py` and [Config document](/Lost-MSth/Arcaea-server/wiki/Config-document) to write a `config.py` file and put it in the same folder with `main.py`. Set HOST to the local IP address and PORT to the open port (80 or 81 or 8080 is recommended). Be careful of port conflicts.
 2. ~~If you choose to use Charles, please configure it correctly.~~
-3. Click **run.bat** to run. Please do not click on the interface, in order to avoid the server stuck because of entering the selected state. (Press Enter to cancel the selection)  
+3. Click `run.bat` to run. Please do not click on the interface, in order to avoid the server stuck because of entering the selected state. (Press Enter to cancel the selection)  
 
-It is no need to care about other information in the CMD window. If there is **Running on ...... (Press CTRL+C to quit)**, the server runs successfully.
+It is no need to care about other information in the CMD window. If there is `Running on ...... (Press CTRL+C to quit)`, the server runs successfully.
 
 > The above is the simplest way to run the server code. If you need a deployment scheme, please refer to the official document of Flask.
 

@@ -5,6 +5,10 @@
   * [/songs](/)
   * [/scores](/)
 
+## Config documentation
+
+* [Config document](/Lost-MSth/Arcaea-server/wiki/Config-document)
+
 
 ## Instruction for use
 
