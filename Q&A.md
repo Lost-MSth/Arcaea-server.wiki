@@ -1,6 +1,6 @@
 # Questions & Answers
 
-> [Chinese Translation Statement] 会提供**地道**且**简略**的中文翻译，因为我懒
+> [Chinese Translation Statement] 会提供**地道**且**简略**的中文翻译，因为我懒  
 > To be continued...
 
 ***
