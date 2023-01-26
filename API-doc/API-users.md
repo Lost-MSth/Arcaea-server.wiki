@@ -28,20 +28,21 @@ To register a new user.
   | email    | str  |          |
 - response data: `dict`
 
-
 ## `/<user_id>`
 
 ### GET
 
 To get a user's information, just like `/user/me`.
+
 - power required: 'select', 'select_me'
 - response data: `dict`
   
 ### PUT
 
 To change a user's information.
+
 - power required: 'change'
-- requset data: `dict`
+- request data: `dict`
   | Key       | Type | Optional |
   | --------- | ---- | -------- |
   | name      | str  | Y        |
@@ -56,6 +57,7 @@ To change a user's information.
 ### GET
 
 To get a user's best30 scores.
+
 - power required: 'select', 'select_me'
 - response data: `dict`
   - data: `list[dict]`
@@ -66,6 +68,7 @@ To get a user's best30 scores.
 ### GET
 
 To get a user's best scores.
+
 - power required: 'select', 'select_me'
 - query:
   | Key         | Allowed values                                            |
@@ -75,12 +78,12 @@ To get a user's best scores.
   | sort        | 'rating', 'difficulty', 'song_id', 'score', 'time_played' |
 - response data: `list[dict]`
 
-  
 ## `/<user_id>/r30`
 
 ### GET
 
 To get a user's recent30 ratings and recent10 potential.
+
 - power required: 'select', 'select_me'
 - response data: `dict`
   - data: `list[dict]`
@@ -91,6 +94,7 @@ To get a user's recent30 ratings and recent10 potential.
 ### GET
 
 To get a user's role and powers.
+
 - power required: 'select', 'select_me'
 - response data: `dict`
   - role: `str`

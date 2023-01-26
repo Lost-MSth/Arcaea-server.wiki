@@ -117,7 +117,7 @@ Only and only `3.ogg`, `video.mp4`, `video_audio.ogg` are available.
 > 2. The web page based on back-end rendering may not be updated any more, and some data can be directly modified in the database
 instead.
 
-V1.2 version adds a management web page, you can carry out some auxiliary operations. The web address is http:// IP : PORT /web (For example, the server port is 80 and the IP address is 192.168.1.2, so the webpage is <http://192.168.1.2:80/web>.）
+V1.2 version adds a management web page, you can carry out some auxiliary operations. The web address is `http:// IP : PORT /web` (For example, the server port is 80 and the IP address is 192.168.1.2, so the webpage is `http://192.168.1.2:80/web`.）
 
 ## Login
 

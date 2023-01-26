@@ -1,13 +1,14 @@
 # Questions & Answers
 
 > [Chinese Translation Statement] 会提供**地道**且**简略**的中文翻译，因为我懒
-
 > To be continued...
 
 ***
+
 ## Past
 
 ***
+
 ### What is this repository? 这个项目是什么？
 
 Well, this repository is the code of a small server which can be used to build a server of the game `Arcaea`. In the repo, some information are given but if you want to learn more, it's up to **you** not me.
@@ -27,6 +28,7 @@ For any questions, after you have tried many methods and the problem also exists
 针对所有问题，最后实在憋不住了可以来问我，当然您要什么都不会一点基础也没有的话，去问百度更好
 
 ***
+
 ### How to submit the questions if necessary 如有必要该如何提交问题
 
 Ways: Email, GitHub issues, GitHub discussions, other chatting softwares...
@@ -40,6 +42,7 @@ By the way, you should have a look at issues and discussions to make sure your q
 顺便，您应该看一眼issue和discussion去确保您的问题没重复
 
 ***
+
 ### Error when starting the server 启动服务端时出现问题
 
 Well, I suppose you know that it is a `python` program and how to run the code.
@@ -48,15 +51,14 @@ First, check the **requirements**. Then, check the host and **port** you set. Th
 
 Make sure that every file is the newest if the server is updating from an old version.
 
-
 咳，假定您知道这个是`python`程序，也知道如何运行代码
 
 请先检查**依赖**，然后看看主机地址和**端口**什么的有没有写错
 
 如果是从旧版本更新过来的请确保所有文件最新
 
-
 ***
+
 ### The client is unable to connect to the server 客户端无法连接服务端
 
 Look at the `CMD` window or the `log` file to check if there are some errors and whether the server received the request.
@@ -67,11 +69,12 @@ Check your network. Check all steps of the way you used to make the client conne
 
 检查网络，检查您用来连接到服务器的方式中的各个环节是否正常
 
-
 ***
+
 ## Present
 
 ***
+
 ### The low version client is ok, but why the high version is not ok? 低版本客户端可以的，为什么高版本不行了？
 
 Version `3.6.0` of the client is a big update and something has been changed since then. If you mean you cannot connect when using a high version, I am sorry that you can go back to the first question and see what I said before.
@@ -83,6 +86,7 @@ If you mean that there are some errors which affect the playing experience, that
 如果您问为什么出现了一些影响游玩体验的错误，那很好，我猜原因是不同版本客户端之间的URL地址不一样，注意一下里面的`斜杠`，然后改代码去
 
 ***
+
 ### `Android` device is ok, but why `iOS` device is not ok? 安卓设备可以，但`iOS`设备为什么不行？
 
 Hmmm... That is because the clients are actually not the same, even if they are the same version. The client of `iOS` devices is stricter to the data from the server and the network connection must be `https` when downloading.
@@ -94,6 +98,7 @@ In addition, I don't have an `iOS` device to test, so there may be surely more b
 而且我没有`iOS`设备，没法测试，所以确实会有更多问题
 
 ***
+
 ### Why some game mechanisms are different from the official server? 为什么有些游戏机制与官服不同？
 
 Oh, if you are very sure, please tell me! Many mechanisms refer to the wiki so they may be wrong.
@@ -105,6 +110,7 @@ However, some different mechanisms are due to my laziness, some are due to my ca
 大部分机制都是参考wiki的，有可能是错的，当然，有些机制不同是我懒，或者我脑抽了
 
 ***
+
 ### Why not success in downloading songs or charts? 为什么歌曲或谱面下载失败？
 
 First and foremost, make sure that the files are complete. A song pack should have data of all songs and a song should have data of all charts except `beyond` difficulty.
@@ -131,8 +137,8 @@ Well, if just the `iOS` devices have this problem, try to change the connection 
 
 嗯，如果就iOS设备有问题，那需要`https`
 
-
 ***
+
 ### Only `Link Play` mode is unavailable 仅`Link Play`模式不可用
 
 Check your UDP host and port please. Make sure that UDP server is running correctly.
@@ -143,11 +149,12 @@ If you use some map remote ways, please check the proxy app. It may not support 
 
 如果您使用了某些远程映射转发功能，请检查代理软件，因为它可能不支持UDP连接
 
-
 ***
+
 ## Future
 
 ***
+
 ### How to use `https`? 如何用`https`连接？
 
 Well, the server can run in `https` mode if you give the SSL certificates and private keys.
@@ -157,6 +164,7 @@ Nevertheless, what I recommend is useing some middlewares to realize it, such as
 嗯，只要您给了SSL证书和私钥，服务器可以用`https`模式运行，但我还是建议您用中间件来实现，比如`Nginx`
 
 ***
+
 ### How to customize `World Mode`? 如何自定义`世界模式`？
 
 Imitate official maps to make your own maps. I believe you can understand most parameters of a map.
@@ -164,6 +172,7 @@ Imitate official maps to make your own maps. I believe you can understand most p
 模仿官方梯子来制作您的梯子，我相信您可以看懂里面的参数
 
 ***
+
 ### How to customize `Course Mode`? 如何自定义`课题模式`？
 
 At present, changing database directly is a way. Another way is changing the `json` file and renew the database.
@@ -171,9 +180,11 @@ At present, changing database directly is a way. Another way is changing the `js
 目前，直接改数据库，或者是改`json`文件然后再更新数据库都行
 
 ***
+
 ## Beyond
 
 ***
+
 ### What is the API? API接口是什么？
 
 It is not related to the game client. This is the API which may be used for front and rear end separation in the future. However I am busy...
