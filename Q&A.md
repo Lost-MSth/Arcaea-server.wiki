@@ -117,6 +117,8 @@ First and foremost, make sure that the files are complete. A song pack should ha
 
 There is a strange mechanism that a very **small** file will not be accepted by the client. Don't occupy a space with an empty file.
 
+Suggest that `base.ogg` should be OGG format. Please perform format conversion instead of changing the suffix.
+
 Additionally, you had better not change song files when the server is running. If you did, please refresh the hash data.
 
 Please make sure that the `songlist` file of the client is correct.
@@ -128,6 +130,8 @@ Well, if just the `iOS` devices have this problem, try to change the connection 
 首先最重要的是确保文件齐全，曲包要包含里面所有曲目的数据，歌曲要包含所有难度谱面的数据（除了`beyond`难度）
 
 有个有点奇葩的机制就是**小**文件不会被客户端接收，所以不要用空文件占位
+
+建议`base.ogg`是OGG格式，请进行格式转换而不是只改个后缀
 
 另外，你最好别在服务端运行时改文件，否则请刷新文件哈希值
 
