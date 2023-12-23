@@ -76,7 +76,7 @@ At present, both old and new version of `arcsong.db` are supported.
 >
 > Only the define number(chart const) and `song_id` of the song is neccessary. You don't need to add other information. ~~(The song database is from another github repository, so it has many things the server doesn't care.)~~
 
-1. If you want to do other things with the datebase, you can refer to any websites or books which teach you sql language.  
+4. If you want to do other things with the datebase, you can refer to any websites or books which teach you sql language.  
 Here is some useful command.  
 Delete one: `delete from chart where song_id='goodtek';`  
 Change one: `update chart set rating_byn=100 where song_id='goodtek';`  

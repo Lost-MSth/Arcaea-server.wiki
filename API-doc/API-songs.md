@@ -4,7 +4,7 @@
 
 ### GET
 
-To get some songs' infomation.
+To get some songs' information.
 
 - power required: 'select', 'select_song_info'
 - query:
@@ -26,7 +26,7 @@ To add the information of a new song.
   | song_id | str        |          |
   | charts  | list[dict] |          |
   | name    | str        | Y        |
-  - charts <a id="charts" />
+  - charts <a id="charts"></a>
     - difficulty: `int`
     - chart_const: `float` Up to one decimal place, negative number for the unranked chart
     - e.g. `[{'difficulty': 0, 'chart_const': 9.9}, ...]`

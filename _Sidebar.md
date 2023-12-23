@@ -3,6 +3,7 @@
 * [API Reference V1](/Lost-MSth/Arcaea-server/wiki/API-document)
   * [/users](/Lost-MSth/Arcaea-server/wiki/API-users)
   * [/songs](/Lost-MSth/Arcaea-server/wiki/API-songs)
+  * [/multiplay](/Lost-MSth/Arcaea-server/wiki/API-multiplay)
 
 ## Config documentation
 

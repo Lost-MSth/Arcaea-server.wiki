@@ -2,6 +2,7 @@
 
 Since v2.4, API interface has been added. You can use it to get or change data in the database.  
 At present the prefix is `/api/v1`.
+
 > It is still in building.
 
 # Standard
@@ -31,14 +32,16 @@ In some requests, you can give some query parameters.
 - fuzzy_query
 - sort
   
-They will help you to get better data.  
+They will help you to get better data.
+
 For example:
 
 ```json
 {"limit": 2, "offset": 0, "query": {}, "fuzzy_query": {}, "sort": [{"column": "song_id"}, {"column": "score", "order": "DESC"}]}
 ```
 
-If sending a request with data is hard, you can also use URL param `query`. A `base64` string of data is accepted.  
+If sending a request with data is hard, you can also use URL param `query`. A `base64` string of data is accepted.
+
 For example:
 
 ```url
@@ -70,7 +73,7 @@ Just like `query`, only value not value list can be accepted, however the search
 ### **sort**
 
 A JSON array. In each array, it should be a JSON object.  
-The order in the array determines the sort priority. Every JSON object should give a sortable parameter named **column** and a sort **order**(ASC or DESC). The default sort order is ASC.
+The order in the array determines the sort priority. Every JSON object should give a sortable parameter named **column** and a sort **order** (ASC or DESC). The default sort order is ASC.
 
 ## Response
 
@@ -89,28 +92,35 @@ Server: waitress
 
 ## Error Code
 
-| Code | Explanation                  |
-| ---- | ---------------------------- |
-| 0    | Success                      |
-| -1   | See status code              |
-| -2   | No data                      |
-| -3   | No data or user              |
-| -4   | Data exist                   |
-| -100 | Invalid post data            |
-| -101 | Invalid data type            |
-| -102 | Invalid query parameter      |
-| -103 | Invalid sort parameter       |
-| -104 | Invalid sort order parameter |
-| -105 | Invalid URL parameter        |
-| -110 | Invalid user_id              |
-| -200 | No permission                |
-| -201 | Wrong username or password   |
-| -202 | User is banned               |
-| -203 | Too many login attempts      |
-| -210 | Username exists              |
-| -211 | Email address exists         |
-| -212 | User code exists             |
-| -999 | Unknown error                |
+| Code | Explanation                            |
+| ---- | -------------------------------------- |
+| 0    | Success                                |
+| -1   | See status code                        |
+| -2   | No data                                |
+| -3   | No data or user                        |
+| -4   | Data exist                             |
+| -100 | Invalid post data                      |
+| -101 | Invalid data type                      |
+| -102 | Invalid query parameter                |
+| -103 | Invalid sort parameter                 |
+| -104 | Invalid sort order parameter           |
+| -105 | Invalid URL parameter                  |
+| -110 | Invalid user_id                        |
+| -120 | Invalid item type                      |
+| -121 | No such item                           |
+| -122 | Item already exists                    |
+| -123 | The collection already has this item   |
+| -124 | The collection does not have this item |
+| -130 | No such character                      |
+| -131 | Invalid skill ID                       |
+| -200 | No permission                          |
+| -201 | Wrong username or password             |
+| -202 | User is banned                         |
+| -203 | Too many login attempts                |
+| -210 | Username exists                        |
+| -211 | Email address exists                   |
+| -212 | User code exists                       |
+| -999 | Unknown error                          |
 
 # Power Management
 

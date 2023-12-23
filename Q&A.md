@@ -17,15 +17,15 @@ It is important to say that it is a **server**, please don't ask about the crack
 
 The following assumes that you have basic capabilities and know how to use `GitHub`.
 
-For any questions, after you have tried many methods and the problem also exists, ask me via any way if you have basic computer knowledge. Otherwise ask `google` please.
+For any questions, after you have tried many methods and the problem also exists, ask me via any way if you have basic computer knowledge. Otherwise ask `Google` please.
 
-这是游戏`Arcaea`的简易服务端代码仓库，我愿意提供的信息都给了，要想知道更多请**自行**努力
+这是游戏 `Arcaea` 的简易服务端代码仓库，我愿意提供的信息都给了，要想知道更多请**自行**努力
 
 对了，这是**服务端**，别直球问怎么破解**客户端**行吗（
 
-以下假设您有基础能力，知道怎么用`GitHub`
+以下假设您有基础能力，知道怎么用 `GitHub`
 
-针对所有问题，最后实在憋不住了可以来问我，当然您要什么都不会一点基础也没有的话，去问百度更好
+针对所有问题，最后实在憋不住了可以来问我，当然您要什么都不会一点基础也没有的话，去问百度更好（我现在对于中文搜索更推荐 Bing）
 
 ***
 
@@ -39,7 +39,7 @@ By the way, you should have a look at issues and discussions to make sure your q
 
 可以通过任何能让我看到的方式，但请提供完整而充足的信息：错误信息、网络数据包详情、设备信息、服务端与客户端版本、您到底干了什么操作才能这样……
 
-顺便，您应该看一眼issue和discussion去确保您的问题没重复
+顺便，您应该看一眼 issue 和 discussion 去确保您的问题没重复
 
 ***
 
@@ -51,7 +51,7 @@ First, check the **requirements**. Then, check the host and **port** you set. Th
 
 Make sure that every file is the newest if the server is updating from an old version.
 
-咳，假定您知道这个是`python`程序，也知道如何运行代码
+咳，假定您知道这个是 `python` 程序，也知道如何运行代码
 
 请先检查**依赖**，然后看看主机地址和**端口**什么的有没有写错
 
@@ -81,9 +81,9 @@ Version `3.6.0` of the client is a big update and something has been changed sin
 
 If you mean that there are some errors which affect the playing experience, that's right. I guess the reason is that the URLs are different between two kinds of clients. Be careful of the `slash` in the URL and try to change it in codes.
 
-`3.6.0`版本客户端是个大大的更新所以很多东西都不一样了。如果您问为什么高版本不能连上了，那我很抱歉您应该看看第一个问题我说了啥子
+`3.6.0` 版本客户端是个大大的更新所以很多东西都不一样了。如果您问为什么高版本不能连上了，那我很抱歉您应该看看第一个问题我说了啥子
 
-如果您问为什么出现了一些影响游玩体验的错误，那很好，我猜原因是不同版本客户端之间的URL地址不一样，注意一下里面的`斜杠`，然后改代码去
+如果您问为什么出现了一些影响游玩体验的错误，那很好，我猜原因是不同版本客户端之间的 URL 地址不一样，注意一下里面的`斜杠`，然后改代码去
 
 ***
 
@@ -93,9 +93,9 @@ Hmmm... That is because the clients are actually not the same, even if they are 
 
 In addition, I don't have an `iOS` device to test, so there may be surely more bugs.
 
-呃，事实上就算版本一致，两个系统的客户端也是不一样的，`iOS`那边对服务器发来的数据更加严格，以及下载时网络连接上必须是`https`
+呃，事实上就算版本一致，两个系统的客户端也是不一样的，`iOS` 那边对服务器发来的数据更加严格，以及下载时网络连接上必须是 `https`
 
-而且我没有`iOS`设备，没法测试，所以确实会有更多问题
+而且我没有 `iOS` 设备，没法测试，所以确实会有更多问题
 
 ***
 
@@ -107,7 +107,7 @@ However, some different mechanisms are due to my laziness, some are due to my ca
 
 太好了，您很确信就请告诉我！
 
-大部分机制都是参考wiki的，有可能是错的，当然，有些机制不同是我懒，或者我脑抽了
+大部分机制都是参考 wiki 的，有可能是错的，当然，有些机制不同是我懒，或者我脑抽了
 
 ***
 
@@ -127,19 +127,19 @@ Another annoying mechanism is that `free` pack cannot be used to download songs,
 
 Well, if just the `iOS` devices have this problem, try to change the connection to `https`.
 
-首先最重要的是确保文件齐全，曲包要包含里面所有曲目的数据，歌曲要包含所有难度谱面的数据（除了`beyond`难度）
+首先最重要的是确保文件齐全，曲包要包含里面所有曲目的数据，歌曲要包含所有难度谱面的数据（除了 `beyond` 难度）
 
 有个有点奇葩的机制就是**小**文件不会被客户端接收，所以不要用空文件占位
 
-建议`base.ogg`是OGG格式，请进行格式转换而不是只改个后缀
+建议 `base.ogg` 是 OGG 格式，请进行格式转换而不是只改个后缀
 
 另外，你最好别在服务端运行时改文件，否则请刷新文件哈希值
 
-请确保客户端`songlist`文件正确
+请确保客户端 `songlist` 文件正确
 
-另一个气人的点就是`free`包不能用于曲目下载，当然只下载`beyond`谱面是可以的
+另一个气人的点就是 `free` 包不能用于曲目下载，当然只下载 `beyond` 谱面是可以的
 
-嗯，如果就iOS设备有问题，那需要`https`
+嗯，如果就iOS设备有问题，那需要 `https`
 
 ***
 
@@ -149,9 +149,9 @@ Check your UDP host and port please. Make sure that UDP server is running correc
 
 If you use some map remote ways, please check the proxy app. It may not support for UDP connections.
 
-请检查UDP主机地址和端口，确保UDP服务器正在运行
+请检查 UDP 主机地址和端口，确保 UDP 服务器正在运行
 
-如果您使用了某些远程映射转发功能，请检查代理软件，因为它可能不支持UDP连接
+如果您使用了某些远程映射转发功能，请检查代理软件，因为它可能不支持 UDP 连接
 
 ***
 
@@ -159,17 +159,17 @@ If you use some map remote ways, please check the proxy app. It may not support 
 
 ***
 
-### How to use `https`? 如何用`https`连接？
+### How to use `https`? 如何用 `https` 连接？
 
 Well, the server can run in `https` mode if you give the SSL certificates and private keys.
 
 Nevertheless, what I recommend is useing some middlewares to realize it, such as `Nginx`.
 
-嗯，只要您给了SSL证书和私钥，服务器可以用`https`模式运行，但我还是建议您用中间件来实现，比如`Nginx`
+嗯，只要您给了SSL证书和私钥，服务器可以用 `https` 模式运行，但我还是建议您用中间件来实现，比如 `Nginx`
 
 ***
 
-### How to customize `World Mode`? 如何自定义`世界模式`？
+### How to customize `World Mode`? 如何自定义 `世界模式`？
 
 Imitate official maps to make your own maps. I believe you can understand most parameters of a map.
 
@@ -177,11 +177,11 @@ Imitate official maps to make your own maps. I believe you can understand most p
 
 ***
 
-### How to customize `Course Mode`? 如何自定义`课题模式`？
+### How to customize `Course Mode`? 如何自定义 `课题模式`？
 
 At present, changing database directly is a way. Another way is changing the `json` file and renew the database.
 
-目前，直接改数据库，或者是改`json`文件然后再更新数据库都行
+目前，直接改数据库，或者是改 `json` 文件然后再更新数据库都行
 
 ***
 
@@ -189,12 +189,12 @@ At present, changing database directly is a way. Another way is changing the `js
 
 ***
 
-### What is the API? API接口是什么？
+### What is the API? API 接口是什么？
 
 It is not related to the game client. This is the API which may be used for front and rear end separation in the future. However I am busy...
 
 You can also use it to get data for your bot.
 
-和游戏客户端无关，这是为了未来的前后端分离设计出来的API接口，不过我超忙的，所以咕了好久了……
+和游戏客户端无关，这是为了未来的前后端分离设计出来的 API 接口，不过我超忙的，所以咕了好久了……
 
-当然您可以将它用在与bot的交互上面
+当然您可以将它用在与 bot 的交互上面

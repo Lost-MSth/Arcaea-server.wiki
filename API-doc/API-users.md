@@ -4,7 +4,7 @@
 
 ### GET
 
-To get some users' infomation.
+To get some users' information.
 
 - power required: 'select'
 - query:
@@ -99,3 +99,23 @@ To get a user's role and powers.
 - response data: `dict`
   - role: `str`
   - powers: `list[str]`
+
+## `/<user_id>/rating`
+
+### GET
+
+To get a user's historical potential value records. The data are from the log database. The unit is **days**.
+
+> Experimental (Not stable)
+
+- power required: 'select', 'select_me'
+- query:
+  | Key             | Type | Optional                                              |
+  | --------------- | ---- | ----------------------------------------------------- |
+  | start_timestamp | int  | Y if `duration` exists                                |
+  | end_timestamp   | int  | Y if `duration` exists                                |
+  | duration        | int  | Y if both `start_timestamp` and `end_timestamp` exist |
+- response data: `dict`
+  - data: `list[dict]`
+    - time: `int`
+    - rating_ptt: `float`
