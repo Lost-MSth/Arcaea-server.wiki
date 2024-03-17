@@ -53,11 +53,13 @@ The **sqlite3.exe** is in the **tools** folder.
 
 ### Import song data
 
-Since `v2.9`, the song database `arcsong.db` will merge into `arcaea_database.db`, and the initial data is no longer provided. You can use `update_song.py` under the `tools` folder to do data migration or import.
+Since `v2.9`, the song database `arcsong.db` will merge into `arcaea_database.db`, and the initial data is no longer provided. **You can use `update_song.py` under the `tools` folder to do data migration or import.**
 
 At present, both old and new version of `arcsong.db` are supported.
 
 [Data source](https://github.com/Arcaea-Infinity/ArcaeaSongDatabase)
+
+[Data source 2](https://github.com/CuSO4Deposit/ArcaeaSongDatabase)
 
 ### How to do it via sqlite3
 
@@ -66,15 +68,14 @@ At present, both old and new version of `arcsong.db` are supported.
 1. Make the exe file in the **database** folder, and run it.  
 2. Use `.open arcaea_database.db` to open the database at first.
 3. Use `insert into chart(song_id,name,rating_pst,rating_prs,rating_ftr,rating_byn) values('goodtek','GOODTEK (Arcaea Edit)',40,65,93,98);` to add the song which is not in the database. (GOODTEK is already in the database, you know.)
-
-> **song_id** means the unique name to show what the song is. (Use '' or "" to show it is a text value.)  
->  
-> **rating_(pst/prs/ftr/byn)** means the define number(chart const) of the song. (pst=past prs=present ftr=future byn=beyond)  
-> The value is ten times of the chart const. (For example, 98 means it is 9.8 and if the song doesn't have a beyond chart, the value should be -1.)
->  
-> **name** is not important and you can fill it at random. (Use '' or "" to show it is a text value.)
->
-> Only the define number(chart const) and `song_id` of the song is neccessary. You don't need to add other information. ~~(The song database is from another github repository, so it has many things the server doesn't care.)~~
+   > **song_id** means the unique name to show what the song is. (Use '' or "" to show it is a text value.)  
+   >  
+   > **rating_(pst/prs/ftr/byn)** means the define number(chart const) of the song. (pst=past prs=present ftr=future byn=beyond)  
+   > The value is ten times of the chart const. (For example, 98 means it is 9.8 and if the song doesn't have a beyond chart, the value should be -1.)
+   >  
+   > **name** is not important and you can fill it at random. (Use '' or "" to show it is a text value.)
+   >
+   > Only the define number(chart const) and `song_id` of the song is neccessary. You don't need to add other information. ~~(The song database is from another github repository, so it has many things the server doesn't care.)~~
 
 4. If you want to do other things with the datebase, you can refer to any websites or books which teach you sql language.  
 Here is some useful command.  
@@ -99,7 +100,7 @@ Optionally, you can put `songlist` in the `database/songs` folder, in order to a
 
 ### Chart file
 
-It must be `*.aff`. The number in the front represents difficulty. 0 to 3 represent past to beyond.
+It must be `*.aff`. The number in the front represents difficulty. 0 to 3 represent Past to Beyond; 4 represents Eternal.
 
 ### Song file
 
@@ -108,6 +109,15 @@ It much be `base.ogg`. Remember to convert your file format.
 ### Additional file
 
 Only and only `3.ogg`, `video.mp4`, `video_audio.ogg` are available.
+
+## About content bundle
+
+- You can use the sub repo [Arcaea-Bundler](https://github.com/Lost-MSth/Arcaea-Bundler)  to generate content bundles and metadata files, or directly use official data.
+- The data directory is located in `database/bundle`, allowing for the creation of subdirectories for easy manual management.
+- Paired bundles and metadata file names need to be the **same** and in the **same directory**, with suffixes of `. cb` and `. json`, respectively. This also means that they are binary files and JSON files, respectively.
+- The server will limit the client version applicable to this content bundle based on the `applicationVersionNumber` in the metadata, and sort it in ascending order according to the `versionNumber`, providing data to the client as needed.
+- Please note that when there is a higher version of the content bundle that is compatible with the client, users will be forced to update it.
+- When modifying the content bundle related data during the runtime of the server, it is necessary to restart the server or refresh the data in the web background to obtain the latest data.
 
 # Webpage
 
@@ -176,6 +186,8 @@ Updated tables include best_score, friend, recent30, user, user_world, item, use
   > If you register first, recent30 will add a new user. Now if you update the database, recent30 of this user will not be synchronized.
 
 - Here you can refresh the hash values of all the files stored in the chart folder in the database. The purpose is to deal with the updating of songs' files.
+
+- Here you can refresh the cache of content bundles with metadata.
 
 - Here you can refresh the ratings of all scores in the database. The purpose is to deal with the updating of songs' chart consts.
 
